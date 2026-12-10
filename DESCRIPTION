@@ -19,10 +19,10 @@ Depends:
 Imports: 
     flextable,
     ggplot2,
-    grDevices,
     officer,
     openxlsx,
-    scales,
+    rlang,
     stats,
+    tools,
     utils,
     writexl
