@@ -1,0 +1,28 @@
+Package: statsortie
+Title: Graphiques, Tableaux Formates et Exportation Multi-Formats
+Version: 0.1.0
+Authors@R: 
+    person("Lygie", "Hwaba", , "hwabalygie@gmail.com", role = c("aut", "cre"))
+Description: Produit des graphiques ggplot2, des tableaux flextable
+    personnalises et exporte les resultats vers Word, Excel, PowerPoint,
+    CSV et PNG.
+License: GPL (>= 3)
+Encoding: UTF-8
+Language: fr
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 8.0.0
+Suggests: 
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Depends: 
+    R (>= 4.0.0)
+Imports: 
+    flextable,
+    ggplot2,
+    grDevices,
+    officer,
+    openxlsx,
+    scales,
+    stats,
+    utils,
+    writexl
