@@ -1,6 +1,6 @@
 Package: statsortie
 Title: Graphiques, Tableaux Formates et Exportation Multi-Formats
-Version: 0.1.0
+Version: 0.2.0
 Authors@R: 
     person("Lygie", "Hwaba", , "hwabalygie@gmail.com", role = c("aut", "cre"))
 Description: Produit des graphiques ggplot2, des tableaux flextable

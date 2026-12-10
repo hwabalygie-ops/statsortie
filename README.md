@@ -19,3 +19,11 @@ g <- creer_graphique(d, type = "boxplot", x = "groupe", y = "score", groupe = "g
 ft <- creer_tableau(d, type = "descriptif", titre = "Statistiques descriptives")
 exporter(ft, tempfile(fileext = ".docx"))
 ```
+
+## Updating / Mise a jour
+
+```r
+remotes::install_github("hwabalygie-ops/statsortie", upgrade = "never")
+packageVersion("statsortie")
+verifier_mise_a_jour()
+```
