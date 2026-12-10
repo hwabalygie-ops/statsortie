@@ -26,3 +26,5 @@ Imports:
     tools,
     utils,
     writexl
+URL: https://github.com/hwabalygie-ops/statsortie
+BugReports: https://github.com/hwabalygie-ops/statsortie/issues
